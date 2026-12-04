@@ -21,7 +21,7 @@ Una flota oculta. Un radar de 10 × 10. Cada jugada te acerca al objetivo.
 
 [![Jugar a Air Battle](https://img.shields.io/badge/JUGAR_A_AIR_BATTLE-C8F768?style=for-the-badge&logo=rocket&logoColor=0B1014)](https://play.air-battle.com/?lang=es)
 [![Web oficial](https://img.shields.io/badge/WEB_OFICIAL-14232E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.air-battle.com/)
-[![Entrar al hangar](https://img.shields.io/badge/ENTRAR_AL_HANGAR-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/BvY4tAHAPR)
+[![Unirse a Telegram](https://img.shields.io/badge/UNIRSE_AL_CANAL-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/play_airbattle)
 
 🛩️ **3 aviones por piloto** &nbsp; · &nbsp; 🎯 **100 casillas en el radar** &nbsp; · &nbsp; ⚔️ **1 rival**
 
@@ -71,11 +71,9 @@ Encuentra a tu próximo rival, comparte tu estrategia y sigue las novedades de A
 
 <div align="center">
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@play_airbattle)
 [![TikTok](https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@play_airbattle)
 [![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/play_airbattle)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/BvY4tAHAPR)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/airbattle_support)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/play_airbattle)
 
 </div>
 
@@ -83,11 +81,19 @@ Encuentra a tu próximo rival, comparte tu estrategia y sigue las novedades de A
 | :--- | :--- |
 | 🎮 **Jugar** | [Entrar a Air Battle](https://play.air-battle.com/?lang=es) |
 | 🌍 **Web** | [www.air-battle.com](https://www.air-battle.com/) |
-| ▶️ **YouTube** | [@play_airbattle](https://www.youtube.com/@play_airbattle) |
 | 🎵 **TikTok** | [@play_airbattle](https://www.tiktok.com/@play_airbattle) |
 | 𝕏 **X** | [@play_airbattle](https://x.com/play_airbattle) |
-| 💬 **Discord** | [Únete a la comunidad de Air Battle](https://discord.gg/BvY4tAHAPR) |
-| ✈️ **Telegram** | [@airbattle_support](https://t.me/airbattle_support) |
+| ✈️ **Telegram** | [@play_airbattle](https://t.me/play_airbattle) |
+
+<div align="center">
+
+<a href="https://t.me/play_airbattle">
+  <img src="https://github.com/user-attachments/assets/445429d8-dad2-431e-a8bc-ecf3fdd6edad" alt="Escanea el código QR para unirte al canal de Telegram de Air Battle" width="300">
+</a>
+
+[**Únete a Telegram · @play_airbattle**](https://t.me/play_airbattle)
+
+</div>
 
 ---
 
