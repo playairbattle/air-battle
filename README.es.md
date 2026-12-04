@@ -65,6 +65,12 @@ Cada partida de pago utiliza **una sola red y una sola moneda**. Revisa la red s
 
 **Tecnología:** juego en el navegador con integración blockchain EVM. La red principal de BNB Smart Chain es una de las redes de producción compatibles.
 
+### 📜 Contratos del juego
+
+- 🔵 **Base/USDC:** [0xa14D3273553E836e47f1d9E73873e524ab30729f](https://basescan.org/address/0xa14D3273553E836e47f1d9E73873e524ab30729f)
+- 🟡 **BNB/USDT:** [0xa14D3273553E836e47f1d9E73873e524ab30729f](https://bscscan.com/address/0xa14D3273553E836e47f1d9E73873e524ab30729f)
+- ⚪ **World/USDC:** [0xa14D3273553E836e47f1d9E73873e524ab30729f](https://worldscan.org/address/0xa14D3273553E836e47f1d9E73873e524ab30729f)
+
 ## 💬 Bienvenido al hangar
 
 Encuentra a tu próximo rival, comparte tu estrategia y sigue las novedades de Air Battle.
@@ -108,7 +114,7 @@ Aquí no se publican la implementación del juego, el código fuente de los cont
 
 ### Direcciones de los contratos
 
-Las direcciones de los contratos y los detalles técnicos de despliegue quedan fuera del alcance de esta página documental. No se incluyen archivos de implementación ni de configuración.
+Las direcciones públicas de los contratos del juego están enlazadas en la sección de redes. No se incluyen archivos de implementación ni de configuración.
 
 La inclusión en un directorio o la revisión por parte de un ecosistema siguen sujetas a los requisitos y al proceso de revisión de cada plataforma.
 
