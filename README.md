@@ -65,6 +65,12 @@ Each paid match uses **one network and one currency**. Check the selected networ
 
 **Technology:** browser-based gameplay with EVM blockchain integration. BNB Smart Chain mainnet is a supported production network.
 
+### 📜 Game contracts
+
+- 🔵 **Base/USDC:** [0xa14D3273553E836e47f1d9E73873e524ab30729f](https://basescan.org/address/0xa14D3273553E836e47f1d9E73873e524ab30729f)
+- 🟡 **BNB/USDT:** [0xa14D3273553E836e47f1d9E73873e524ab30729f](https://bscscan.com/address/0xa14D3273553E836e47f1d9E73873e524ab30729f)
+- ⚪ **World/USDC:** [0xa14D3273553E836e47f1d9E73873e524ab30729f](https://worldscan.org/address/0xa14D3273553E836e47f1d9E73873e524ab30729f)
+
 ## 💬 Welcome to the hangar
 
 Find your next rival, share your strategy and stay connected with Air Battle.
@@ -108,7 +114,7 @@ The game implementation, smart contract source code, deployment configuration an
 
 ### Contract addresses
 
-Contract addresses and technical deployment details are outside the scope of this documentation-only page. No implementation or configuration files are included.
+Public game contract addresses are linked in the network section above. Implementation and configuration files are not included.
 
 A directory listing or ecosystem review remains subject to the directory's own requirements and review process.
 
